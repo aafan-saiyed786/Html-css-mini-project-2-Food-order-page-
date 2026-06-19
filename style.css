@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #676767;
+}
+
+#container{
+    height: 520px;
+    width: 360px;
+    background-color: #2e2e2e;
+    margin-top: 110px;
+    margin-left: 530px;
+    border-radius: 15px;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+#burger{
+    width: 280px;
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-left: 38px;
+    padding-right: 20px;
+}
+
+#titlerow{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-family: sans-serif;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+#title2{
+    color: #4caf50;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+
+#rating{
+    margin-top: 5px;
+    margin-left: 17px;
+}
+
+
+
+#star{
+    width: 20px;
+    vertical-align: middle;
+}
+
+
+#ratingtext{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #cccccc;
+    padding-left: 2px;
+    vertical-align: middle;
+}
+
+#parting{
+    color: #cccccc;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#description{
+    font-size: 14px;
+    color: #cccccc;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+#clock{
+    width: 40px;
+    margin-top: 20px;
+    margin-left: 15px;
+    vertical-align: middle;
+}
+
+#bike{
+    width: 50px;
+    margin-top: -56px;
+    margin-left: 40px;
+    vertical-align: middle;
+}
+
+#time{
+    vertical-align: middle;
+    font-size: 20px;
+    color: #cccccc;
+    font-weight: 400;
+}
+
+
+#time2{
+    vertical-align: middle;
+    font-size: 14px;
+    color: #cccccc;
+    display: inline-block;
+    margin-left: 56px;
+    margin-top: -30px;
+}
+
+#add{
+    height: 50px;
+    width: 280px;
+    background-color: #4caf50;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#cart{
+    padding-top: 20px;
+    padding-left: 38px;
+    padding-right: 20px;
+}
